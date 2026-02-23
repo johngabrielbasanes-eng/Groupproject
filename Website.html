@@ -1,0 +1,280 @@
+/* ===== GLOBAL DESIGN ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #4e73df, #1cc88a);
+    min-height: 100vh;
+    color: white;
+}
+
+/* ===== NAVIGATION ===== */
+nav {
+    background: rgba(0, 0, 0, 0.7);
+    padding: 15px 30px;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    margin-right: 20px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #ffd43b;
+}
+
+/* ===== MAIN CONTAINER ===== */
+.container {
+    text-align: center;
+    padding: 80px 20px;
+    animation: fadeIn 1s ease-in-out;
+}
+
+h1 {
+    margin-bottom: 30px;
+    font-size: 36px;
+}
+
+/* ===== BUTTON STYLE ===== */
+.button-group a {
+    display: inline-block;
+    margin: 15px;
+    padding: 15px 35px;
+    background: white;
+    color: #4e73df;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 40px;
+    transition: 0.3s;
+}
+
+.button-group a:hover {
+    background: #ffd43b;
+    transform: scale(1.1);
+}
+
+/* ===== INFO CARD ===== */
+.card {
+    background: rgba(255,255,255,0.15);
+    padding: 30px;
+    border-radius: 20px;
+    max-width: 750px;
+    margin: auto;
+    text-align: left;
+}
+
+.card p {
+    margin: 8px 0;
+}
+
+.card b {
+    color: #ffd43b;
+}
+
+/* ===== BACK BUTTON ===== */
+.back-btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 10px 25px;
+    background: white;
+    color: #4e73df;
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.back-btn:hover {
+    background: #ffd43b;
+}
+
+/* ===== ANIMATION ===== */
+@keyframes fadeIn {
+    from {opacity: 0; transform: translateY(20px);}
+    to {opacity: 1; transform: translateY(0);}
+}
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Group Introduction</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+    <a href="index.html">Home</a>
+</nav>
+
+<div class="container">
+    <h1>Welcome to Our Group Introduction</h1>
+
+    <div class="button-group">
+        <a href="basanes.html">BASANES</a>
+        <a href="giane.html">Giane</a>
+        <a href="jeah.html">Jeah</a>
+        <a href="kurt.html">Kurt</a>
+    </div>
+</div>
+
+</body>
+</html>
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Basanes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+    <a href="index.html">Home</a>
+</nav>
+
+<div class="container">
+    <h1>BASANES</h1>
+
+    <div class="card">
+        <p><b>Name:</b> Basanes, John Gabriel A.</p>
+        <p><b>Age:</b> 18</p>
+        <p><b>Address:</b> Victoria Valley Antipolo City</p>
+        <p><b>Birthday:</b> September 10, 2007</p>
+        <p><b>Birth Place:</b> Valenzuela City</p>
+        <p><b>Motto:</b> If you keep looking in this world the negative way you will adapt but if you see it as positive you will grow</p>
+        <p><b>Hobby:</b> Altar Server, Media Team, Choir, Organist/Pianist at Antipolo Cathedral</p>
+        <p><b>Talent:</b> Singing, Playing Instruments</p>
+        <p><b>Dream Course:</b> Tourism</p>
+        <p><b>Why:</b> I wasn't ready</p>
+        <p><b>Father:</b> Allen Basanes</p>
+        <p><b>Mother:</b> Lady Lean L. Acosta (OFW)</p>
+        <p><b>Crush:</b> Giane D. Agcaoili</p>
+    </div>
+
+    <a href="index.html" class="back-btn">Back to Home</a>
+</div>
+
+</body>
+</html>
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Giane</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+    <a href="index.html">Home</a>
+</nav>
+
+<div class="container">
+    <h1>Giane</h1>
+
+    <div class="card">
+        <p><b>Name:</b> Giane D. Agcaoili</p>
+        <p><b>Age:</b> 18</p>
+        <p><b>Address:</b> Brgy. Dalig, Antipolo City</p>
+        <p><b>Birthday:</b> February 25, 2007</p>
+        <p><b>Birth Place:</b> Antipolo City</p>
+        <p><b>Motto:</b> Isaiah 60:22 - When the time is right, the Lord will make it happen</p>
+        <p><b>Hobby:</b> Cooking</p>
+        <p><b>Talent:</b> Dancing</p>
+        <p><b>Dream Course:</b> Hospitality Management</p>
+        <p><b>Why:</b> It's my dream</p>
+        <p><b>Father:</b> Joel P. Agcaoili (Construction Worker)</p>
+        <p><b>Mother:</b> Elizabeth M. Dayto (House Wife)</p>
+        <p><b>Crush:</b> John Gabriel</p>
+    </div>
+
+    <a href="index.html" class="back-btn">Back to Home</a>
+</div>
+
+</body>
+</html>
+
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Jeah</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+    <a href="index.html">Home</a>
+</nav>
+
+<div class="container">
+    <h1>Jeah</h1>
+
+    <div class="card">
+        <p><b>Name:</b> Jeah Macy P. Dogos</p>
+        <p><b>Age:</b> 19</p>
+        <p><b>Address:</b> Brgy. Dela Paz</p>
+        <p><b>Birthday:</b> October 30, 2006</p>
+        <p><b>Birth Place:</b> Antipolo City</p>
+        <p><b>Motto:</b> Difficult roads often lead to beautiful destinations</p>
+        <p><b>Hobby:</b> Cooking</p>
+        <p><b>Dream Course:</b> Hospitality Management</p>
+        <p><b>Why:</b> Passion for service and travel</p>
+        <p><b>Father:</b> Jimmy S.J. Dogos (Driver)</p>
+        <p><b>Mother:</b> Ma. Victoria E. Paz (House Wife)</p>
+        <p><b>Crush:</b> Kurt</p>
+    </div>
+
+    <a href="index.html" class="back-btn">Back to Home</a>
+</div>
+
+</body>
+</html>
+
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Kurt</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+    <a href="index.html">Home</a>
+</nav>
+
+<div class="container">
+    <h1>Kurt</h1>
+
+    <div class="card">
+        <p><b>Name:</b> Kurt Yuan S. Priolo</p>
+        <p><b>Age:</b> 19</p>
+        <p><b>Address:</b> Brgy. Dela Paz, Antipolo City</p>
+        <p><b>Birthday:</b> February 28, 2006</p>
+        <p><b>Birth Place:</b> Marikina City</p>
+        <p><b>Motto:</b> You are the only thing that matters</p>
+        <p><b>Hobby:</b> Hooping Basketball</p>
+        <p><b>Dream Course:</b> BSHM</p>
+        <p><b>Why:</b> To become a chef on a cruise ship</p>
+        <p><b>Father:</b> Jolowie Priolo (OFW)</p>
+        <p><b>Mother:</b> Mery Rose S. Priolo (OFW)</p>
+        <p><b>Crush:</b> Only Jeah</p>
+    </div>
+
+    <a href="index.html" class="back-btn">Back to Home</a>
+</div>
+
+</body>
+</html>
